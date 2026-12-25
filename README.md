@@ -9,7 +9,7 @@
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Your-Name-Here&theme=gruvbox)](https://github.com/anuraghazra/github-readme-stats)
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Your-Name-Here&count_private=true&theme=gruvbox)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Your-Name-Here&rank_icon=percentile&custom_title=My%20Github%20Stats&include_all_commits=true&theme=vision-friendly-dark)](https://github-stats-extended.vercel.app/api?username=Your-Name-Here&rank_icon=percentile&custom_title=My%20Github%20Stats&include_all_commits=true&theme=vision-friendly-dark)
 
 ***Main Skills***
 
